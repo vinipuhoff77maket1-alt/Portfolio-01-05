@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-graphite-900: #1a1a1a;
+  --color-graphite-800: #2a2a2a;
+  --color-graphite-700: #3a3a3a;
+}
+
+@layer base {
+  body {
+    @apply bg-graphite-900 text-gray-200 antialiased font-sans;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-xl;
+}
+
+.hover-glow {
+  @apply transition-all duration-300 hover:text-white hover:shadow-[0_0_20px_rgba(255,255,255,0.1)];
+}
